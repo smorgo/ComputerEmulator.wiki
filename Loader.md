@@ -6,6 +6,8 @@ The answer is the Loader class, supported by some CPU-specific extensions that m
 
 The Loader class provides a [fluent-API](https://en.wikipedia.org/wiki/Fluent_interface) that uses method chaining to reduce the amount of code you have to write. It maintains a cursor; a pointer into memory that is incremented as you write, so that you don't need to explicitly specify the memory address for each instruction. And it supports the use of labels, so you can refer to specific memory addresses by name, without having to worry about the physical address.
 
+You write valid C# source code, but it reads like 6502 assembly language and the result is to get code into the emulator's memory.
+
 The result is that you can write a 6502 machine code program inside your C# source code like this:
 
 ```
