@@ -15,6 +15,11 @@ Yes, that's it. It's the processor I grew up with. Of course, I'm hoping to supp
 * Virtual remote [Display Adapter](Display_Adapter)
 * Virtual remote [Keyboard](Keyboard)
 
+## Programming the Emulator
+The virtual 6502 processor is programmed by writing 6502 machine code instructions into memory, telling the processor where the executable code starts, and resetting it. The project does not yet have an assembler, so you write code in C# to load the relevant bytes into the virtual memory space. Machine code programming is hard, but I've written an abstraction layer to make it much easier. So much so, that I don't think Assembly language is significantly easier. I'm quite proud of the way the 6502 code seems to inline so nicely into C# source code.
+
+Head over to the [Loader](Loader) page to learn more.
+ 
 ## Running the Emulator
 
 If you're here, hoping to install and run the emulator, you're going to be somewhat disappointed. In these early stages, the focus is very much on the development of the emulator. The only way to run it at the moment is to fire up the solution in a development environment and to run some or all of the numerous unit tests.
