@@ -66,5 +66,8 @@ If you know 6502 assembly language, you'll have no trouble working out what's go
 
 As the Loader has evolved, the code that you write has become cleaner and cleaner. Here's an example of an early version of a test:
 
+![Old version of Hello, World!](images/HelloWorldOld.png)
 
 And here's the same code using the latest (later, at least):
+
+![Old version of Hello, World!](images/HelloWorldNew.png)
