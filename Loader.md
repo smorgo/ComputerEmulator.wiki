@@ -63,3 +63,8 @@ using(var _ = mem.Load(0x8000))
 ```
 
 If you know 6502 assembly language, you'll have no trouble working out what's going on, here.
+
+As the Loader has evolved, the code that you write has become cleaner and cleaner. Here's an example of an early version of a test:
+
+
+And here's the same code using the latest (later, at least):
